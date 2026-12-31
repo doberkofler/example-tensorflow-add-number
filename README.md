@@ -2,9 +2,13 @@
 
 # Install
 
-- npm i
+- `pnpm install`
 
 # Run
 
-- npm run train
-- npm run predict
+- `pnpm run train`
+- `pnpm run predict`
+
+# Verify
+
+- `pnpm run verify`
