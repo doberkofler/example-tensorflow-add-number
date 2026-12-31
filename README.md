@@ -1,14 +1,26 @@
-# A basic example for TensorFlow
+# example-tensorflow-add-number
 
-# Install
+A basic machine learning example using TensorFlow.js to train a model that adds two numbers.
 
-- `pnpm install`
+## Install
 
-# Run
+```bash
+pnpm install
+```
 
-- `pnpm run train`
-- `pnpm run predict`
+## Run
 
-# Verify
+```bash
+pnpm run train
+pnpm run predict
+```
 
-- `pnpm run verify`
+## Verify
+
+```bash
+pnpm run verify
+```
+
+## License
+
+[MIT](LICENSE)
