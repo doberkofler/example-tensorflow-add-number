@@ -1,6 +1,6 @@
 {
 	"name": "example-tensorflow-add-number",
-	"version": "1.0.0",
+	"version": "0.1.0",
 	"description": "A basic example for TensorFlow",
 	"license": "MIT",
 	"type": "module",
